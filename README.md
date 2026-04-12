@@ -1,8 +1,8 @@
-Softwaretechnologie: Java 2
+Softwaretechnologie: Java II
 
 # Übung 1
 
-Ab Übung 2 sollten die Übungen via GitHub abgegeben werden. In der ersten Übung werden sie (wie im Wintersemester) als zip-Datei in ilias hochgeladen.
+Ab Übung 2 sollen die Übungen via GitHub abgegeben werden. In der ersten Übung werden sie (wie im Wintersemester) als zip-Datei in ilias hochgeladen.
 
 ## a) Fehler finden
 
