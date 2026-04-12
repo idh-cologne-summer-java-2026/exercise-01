@@ -35,4 +35,4 @@ Enter the amount to withdraw: exit
 
 ## c) GitHub-Account schicken
 
-Falls noch nicht geschehen, schicken Sie Ihren GitHub-Account an [nils.reiter@uni-koeln.de](mailto:nils.reiter@uni-koeln.de).
+Falls noch nicht geschehen, tragen Sie Ihren GitHub-Account-Namen in der Tabelle in Ilias ein.
