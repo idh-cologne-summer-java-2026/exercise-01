@@ -20,7 +20,10 @@ public class ATM {
 				System.out.print("Enter the amount to withdraw: ");
 				int amount = Integer.parseInt(br.readLine());
 				cashout(amount);
+			} catch (NumberFormatException e) {
+				System.err.println("Only full numbers can be entered. Try again.");
 			} catch (Exception e) {
+				e.printStackTrace();
 				break;
 			}
 		}
