@@ -10,7 +10,7 @@ public class ATM {
 	 * Main command loop of the ATM
 	 * Asks the user to enter a number, and passes this number to the function cashout(...) 
 	 * which actually does the calculation and produces money.
-	 * If the user enters anything else than an integer number, the loop breaks 
+	 * If the user enters anything that cannot be converted to an integer number, the loop breaks 
 	 * and the program exists
 	 */
 	public void run() {

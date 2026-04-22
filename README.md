@@ -1,8 +1,8 @@
-Softwaretechnologie: Java 2
+Softwaretechnologie: Java II
 
 # Übung 1
 
-Ab Übung 2 sollten die Übungen via GitHub abgegeben werden. In der ersten Übung werden sie (wie im Wintersemester) als zip-Datei in ilias hochgeladen.
+Ab Übung 2 sollen die Übungen via GitHub abgegeben werden. In der ersten Übung werden sie (wie im Wintersemester) als zip-Datei in ilias hochgeladen.
 
 ## a) Fehler finden
 
@@ -35,4 +35,4 @@ Enter the amount to withdraw: exit
 
 ## c) GitHub-Account schicken
 
-Falls noch nicht geschehen, schicken Sie Ihren GitHub-Account an [nils.reiter@uni-koeln.de](mailto:nils.reiter@uni-koeln.de).
+Falls noch nicht geschehen, tragen Sie Ihren GitHub-Account-Namen in der Tabelle in Ilias ein.
